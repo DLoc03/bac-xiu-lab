@@ -3,7 +3,7 @@ title: "Tôi dạy đàn cờ thú học phép biến hình — và suýt bị c
 date: 2026-12-04
 category: Nhật ký
 tags: [Dự án cá nhân, Game, Bạc xỉu]
-image: assets/images/beastmorph-v030.webp
+image: assets/images/beastmorph-fix-game.webp
 ---
 
 Hi, lại là Bạc Xỉu Lười đây. Hôm nay không kể chuyện công ty nữa — hôm nay kể chuyện đàn thú ở nhà tôi vừa tốt nghiệp một khóa học phép thuật haha.
